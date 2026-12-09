@@ -1,0 +1,5 @@
+# Optional OCR dependencies - install on systems where PaddlePaddle is supported
+# For Linux/Mac with Python 3.8-3.10:
+#   pip install -r requirements-ocr.txt
+paddleocr==2.7.3
+paddlepaddle==2.6.0

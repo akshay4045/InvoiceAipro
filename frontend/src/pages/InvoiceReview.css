@@ -1,0 +1,200 @@
+/* InvoiceReview Page Styles */
+
+.invoice-review-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Page Header */
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.review-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.review-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.review-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.review-pending-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  background-color: var(--warning-100);
+  color: var(--warning-800);
+  border: 1px solid var(--warning-200);
+}
+
+.review-subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.review-header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Review Metrics Grid */
+.review-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-md);
+}
+
+/* Review Filters */
+.review-filter-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.review-filter-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  flex: 1;
+}
+
+/* Confidence Bar in Table */
+.confidence-cell-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  width: 100%;
+  max-width: 120px;
+}
+
+.confidence-progress-bar {
+  flex: 1;
+  height: 6px;
+  background-color: var(--gray-200);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.confidence-progress-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width var(--transition-fast);
+}
+
+.confidence-progress-fill.high {
+  background-color: var(--success-500);
+}
+
+.confidence-progress-fill.medium {
+  background-color: var(--warning-500);
+}
+
+.confidence-progress-fill.low {
+  background-color: var(--error-500);
+}
+
+.confidence-pct-text {
+  font-size: var(--text-xs);
+  font-weight: var(--font-semibold);
+  font-family: var(--font-mono);
+  min-width: 32px;
+  text-align: right;
+  color: var(--text-secondary);
+}
+
+/* Quick Action Buttons in Table */
+.review-actions-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.quick-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.quick-btn.approve {
+  color: var(--success-600);
+}
+.quick-btn.approve:hover {
+  background-color: var(--success-50);
+  border-color: var(--success-300);
+}
+
+.quick-btn.reject {
+  color: var(--error-600);
+}
+.quick-btn.reject:hover {
+  background-color: var(--error-50);
+  border-color: var(--error-300);
+}
+
+.quick-btn.view {
+  color: var(--primary-600);
+}
+.quick-btn.view:hover {
+  background-color: var(--primary-50);
+  border-color: var(--primary-300);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .invoice-review-page {
+    padding: var(--space-md);
+  }
+
+  .review-filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .review-filter-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

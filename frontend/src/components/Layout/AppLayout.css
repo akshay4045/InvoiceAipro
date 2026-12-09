@@ -1,0 +1,42 @@
+/* AppLayout Styles */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  width: 100%;
+}
+
+.app-main-wrapper {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin-left: var(--sidebar-width);
+  min-height: 100vh;
+  transition: margin-left var(--transition-slow);
+}
+
+.app-content-body {
+  flex: 1 1 auto;
+  padding: var(--space-xl);
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .app-content-body {
+    padding: var(--space-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .app-main-wrapper {
+    margin-left: 0;
+  }
+
+  .app-content-body {
+    padding: var(--space-md);
+  }
+}
